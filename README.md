@@ -31,13 +31,13 @@ Picture of the window: after the picture check (placeholder until then, no forei
 
 ## Part of FreeSynergy
 
-Draw belongs to the project-management suite and is part of the "together" step of the plan. FreeSynergy is a family of programs that are free for everyone, forever, and that keep your data yours. The documentation, the manifesto and the overall plan live in [fs-documentation](https://github.com/FreeSynergy/fs-documentation); the reading version is at <https://freesynergy.github.io/fs-documentation/>. Start with the [manifesto](https://freesynergy.github.io/fs-documentation/manifesto/) if you want to know why we do this.
+Draw belongs to the project-management suite and is part of the "together" step of the plan. FreeSynergy is a family of programs that are free for everyone, forever, and that keep your data yours. The documentation, the manifesto and the overall plan live in [fs-documentation](https://github.com/FreeSynergy-Net/fs-documentation); the reading version is at <https://freesynergy.github.io/fs-documentation/>. Start with the [manifesto](https://freesynergy.github.io/fs-documentation/manifesto/) if you want to know why we do this.
 
 
 ## For developers
 
 - Workspace crates (engine and frontend are separate processes, ADR 0021): `fs-draw-core` (core, no GUI, no Blinc), `fs-draw-server` (`whiteboard.capnp` over a Unix socket), `fs-draw-client` (what a frontend holds: handshake, lease, boards), `fs-draw-simple` (the frontend `simple`, on fs-components; depends on the client only, never on the core or the server), `fs-draw-bin` (the binary `fs-draw`: starter and `serve`).
 - The frontend is a package of its own (ADR 0094 draft, stage 1): `packaging/frontends/simple.metainfo.xml` (AppStream addon). A frontend that finds the server's contract does not fit exits with code 3; the starter then says so and starts `simple`.
-- The contract is `whiteboard.capnp` in [fs-interfaces](https://github.com/FreeSynergy/fs-interfaces) (draft, provisional). Draw owns it.
+- The contract is `whiteboard.capnp` in [fs-interfaces](https://github.com/FreeSynergy-Net/fs-kernel-interfaces) (draft, provisional). Draw owns it.
 - Build and test: `cargo build --workspace` and `cargo test --workspace --all-features`.
 - Design and decisions: [DESIGN.md](DESIGN.md). Licence: MIT OR Apache-2.0.
