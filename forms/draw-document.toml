@@ -1,0 +1,100 @@
+# forms description of the frontend "draw-document": ONE drawing (form single-record@1.2.0: name, size, shapes, repeated shape); scope = the drawing id.
+# IMPORT FORM ONLY (ADR 0096 point 6), Format 4. Description only, no code. Written 14.12.2026 (AI help: Claude Sonnet 5.5), modelled on fs-writers forms/D-F2-document.toml.
+# READ ONLY: the shapes are shown as the record's fields; the drawing on a canvas needs the canvas component (CHECKLIST.md). Editing = a later card (needs write commands of the module).
+# Field names are the module's (catalog/forms.json of fs-module-drawing). UNVERIFIED against the real block catalog (not run yet): card in CHECKLIST.md.
+schema = 4
+kind = "frontend"
+id = "draw-document"
+extends = "net.freesynergy.Draw"
+exec = "fs-forms-run"
+title = "draw.document.title"
+style = "default"
+
+[[requires]]
+elem = "requires:1"
+contract = "drawing@>=0.0.1, <0.1.0"
+
+[[source]]
+elem = "source:1"
+n = 1
+contract = "drawing@>=0.0.1, <0.1.0"
+type = "Drawing"
+scope = "{selected-list}"
+
+[[menu]]
+elem = "menu:0"
+kind = "standard-program"
+
+[[menu]]
+elem = "menu:9"
+kind = "standard-help"
+
+[[page]]
+elem = "page:document"
+page = "document"
+frame = "workbench"
+navigation = "single"
+
+[[page.place]]
+elem = "block:document/main"
+at = "main"
+block = "board-detail"
+source = 1
+
+[[page.place.bind]]
+elem = "binding:document/main/record/0"
+slot = "record"
+nth = 0
+
+[[page.place.bind]]
+elem = "binding:document/main/title/0"
+slot = "title"
+nth = 0
+field = "name"
+role = "display"
+
+[[page.place.bind]]
+elem = "binding:document/main/properties/0"
+slot = "properties"
+nth = 0
+field = "size"
+role = "display"
+
+[[page.place.bind]]
+elem = "binding:document/main/properties/1"
+slot = "properties"
+nth = 1
+field = "shapes"
+role = "display"
+
+[[page.place.bind]]
+elem = "binding:document/main/properties/2"
+slot = "properties"
+nth = 2
+field = "shape"
+role = "display"
+
+[[page.place]]
+elem = "block:document/empty"
+at = "empty"
+block = "empty-state"
+title = "draw.document.empty.title"
+text = "draw.document.empty.text"
+
+[[page.place]]
+elem = "block:document/partial"
+at = "partial"
+block = "partial-notice"
+
+[[view]]
+elem = "view:document"
+view = "document"
+
+[sample]
+anchor = { month = "2026-12", zone = "Europe/Berlin" }
+
+[[sample.set]]
+source = 1
+form = "single-record@^1.2.0"
+type = "Drawing"
+fixed = "drawing.sample"

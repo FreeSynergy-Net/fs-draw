@@ -1,4 +1,4 @@
-# Copy to <repo>/.github/workflows/check.yml - runs fmt, clippy (pedantic), tests and the coding rules on every push.
+# written after the sibling data package fs-recipes; regenerate with fs-blueprint at the pinned release (CHECKLIST.md)
 name: check
 on:
   push:
@@ -11,9 +11,11 @@ concurrency:
   group: "${{ github.workflow }}-${{ github.ref }}"
   cancel-in-progress: true
 
+# ONE caller for both kinds of repo: the reusable workflow of fs-release decides by itself. A repo with a Cargo.toml gets the code gates; a data package (scaffold.toml,
+# no Cargo.toml) runs in data mode (identity, rust-rules, lock, files; the release-inputs and the release plan probe too), and `blueprint: warn` runs `fs-blueprint check --drift` in both.
+# The pin is the value `[ci] release` of the manifest (mandatory): a full commit SHA of fs-release whose check.yml has the data mode and whose tool reads this manifest (never a tag, never @main).
 jobs:
   check:
-    uses: FreeSynergy-Net/fs-tool-release/.github/workflows/check.yml@9eed5c95eb7311f2b68266a012ec778f51e3ac38
+    uses: FreeSynergy-Net/fs-tool-release/.github/workflows/check.yml@87cf0b0168075e12fc3f75f90c9d0aca32e23024
     with:
-      # Software Vulkan (lavapipe) and fonts for the tests that draw a picture of the window; a runner has no GPU
-      software-gpu: true
+      blueprint: warn

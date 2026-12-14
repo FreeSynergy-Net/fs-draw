@@ -1,6 +1,12 @@
 # Changelog
 
-## 0.0.2
+## 0.0.3 (not tagged)
+
+- **The program is now a pure description** (CLAUDE.md section 12) over the module `drawing` (repo fs-module-drawing): manifest `scaffold.toml`, two forms descriptions (`forms/draw-list.toml` on `rows@1.0.0`, `forms/draw-document.toml` on `single-record@1.2.0`), a menu description (`menu/draw-menu.toml`), texts (`texts/en.mf2`, `texts/de.mf2`), packaging. No code, no sample data of its own (the module's samples are the source). Read only; editing comes later.
+- **Removed from this branch** (it stays in the history and on `main` until the new package replaces it): the whole Rust workspace (`crates/`: fs-draw-core, -server, -client, -simple, -bin), `Cargo.toml`, `Cargo.lock`, `clippy.toml`, `.cargo`, `.fs-lock-sources.toml`, `DESIGN.md`, the PNG icon (the icon is now a freedesktop NAME). The engine (model, merge, geometry, spatial index, validation, tests) moves to fs-module-drawing with MB-6; the server, client and window are dropped (host, module service and forms replace them).
+- Written with the help of Claude (Anthropic).
+
+## 0.0.2 (legacy program with code, on main)
 
 ### English
 

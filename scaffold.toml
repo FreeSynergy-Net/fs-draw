@@ -1,0 +1,45 @@
+# Blueprint of fs-draw (schema 2). Data-only package: no code (CLAUDE.md section 12). Description-only replacement of the legacy program (branch unreviewed/p1-description).
+# The drawings are owned by the module `drawing` (repo fs-module-drawing; a Drawing EXTENDS CreativeWork, section 7a.4); this program only SHOWS them, read only for now. The forms descriptions lie in forms/, the menu description in menu/, the words in texts/.
+# Sample data: NONE of its own. The module's samples are the source (fixed source `drawing.sample`, assumed; card in CHECKLIST.md).
+schema = 2
+
+[program]
+name = "draw"
+version = "0.0.3"
+skeleton = "0.1.0"
+capability = "drawing"
+categories = ["Graphics", "VectorGraphics"]
+starter_min = "0.0.25"
+summary = { en = "Draw", de = "Zeichnen" }
+description = { en = "Browse drawings: a list and one drawing with its shapes. Read only for now; editing comes with the canvas component (CHECKLIST.md).", de = "Zeichnungen durchsehen: eine Liste und eine Zeichnung mit ihren Formen. Vorerst nur lesen; das Bearbeiten kommt mit der Canvas-Komponente (CHECKLIST.md)." }
+
+# PLACEHOLDER id, as in the sibling data packages: the sha256 of `net.freesynergy.Draw` (first 8 bytes, top bit set), a name-derived value that stands for no schema file; the program provides nothing.
+[contract]
+version = "0.1"
+id = "0x947ed76b423b5481"
+provides = []
+
+[ci]
+release = "87cf0b0168075e12fc3f75f90c9d0aca32e23024"
+
+# Art 1: the module drawing (fs-module-drawing) owns the type Drawing; provider and socket `drawing`; commands drawing.list and drawing.get; forms rows@1.0.0 and single-record@1.2.0. Floor 0.0.1: the first version of the module (branch unreviewed/d1-drawing-kind, no tag yet).
+[[module]]
+name = "drawing"
+kind = "standard"
+version = "0.0.1"
+
+[[type]]
+name = "Drawing"
+module = "drawing"
+
+# Two frontends over the same module: the list and one drawing. `standard` is the `id` of the forms file.
+[[frontend]]
+standard = "draw-list"
+layout = "forms/draw-list.toml"
+covers = ["Drawing.list"]
+recommended = true
+
+[[frontend]]
+standard = "draw-document"
+layout = "forms/draw-document.toml"
+covers = ["Drawing.get"]

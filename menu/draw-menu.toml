@@ -1,0 +1,454 @@
+# Menu description of fs-draw: DATA, no code. Written 14.12.2026 (AI help: Claude Sonnet 5.5).
+# The groups and the order of the items follow the reference menus (information only, ADR 0013: names, order, groups and shortcuts; no code, no graphics copied).
+# Each item points to a command KEY. `state = "enabled"`: the command is served today (module drawing: drawing.list, drawing.get). `state = "planned"`: no module serves the key yet; the control stays locked ("coming") and the key is the one PROPOSED in the command mapping, so nothing is invented twice.
+# `variant` = a value of the ONE key (variants live inside the key, not in new keys). `label` and `group-label` are NAMES of text objects (texts/*.mf2). `icon` = freedesktop name; the icon set supplies the picture.
+# The group `shared` is the ONE fixed item every program shows in the same place (menu plan section 3); it comes from Scaffold and Forms, not from this program.
+# Shortcut spelling: lower case with `+`, as in the sibling forms (ctrl+n). Which key is the primary key per platform is the host's task (CHECKLIST.md).
+schema = 1
+id = "draw-menu"
+extends = "net.freesynergy.Draw"
+module = "drawing"
+
+[[group]]
+id = "file"
+label = "draw.menu.file"
+order = 0
+
+[[group]]
+id = "edit"
+label = "draw.menu.edit"
+order = 1
+
+[[group]]
+id = "view"
+label = "draw.menu.view"
+order = 2
+
+[[group]]
+id = "object"
+label = "draw.menu.object"
+order = 3
+
+[[group]]
+id = "shared"
+label = "draw.menu.shared"
+order = 4
+
+[[group]]
+id = "help"
+label = "draw.menu.help"
+order = 5
+
+[[item]]
+id = "file.new"
+group = "file"
+label = "common.new"
+command = "file.new"
+icon = "document-new"
+shortcut = "ctrl+n"
+state = "planned"
+
+[[item]]
+id = "file.open"
+group = "file"
+label = "draw.menu.file.open"
+command = "drawing.get"
+icon = "document-open"
+shortcut = "ctrl+o"
+state = "enabled"
+
+[[item]]
+id = "file.close"
+group = "file"
+label = "draw.menu.file.close"
+command = "file.close"
+icon = "window-close"
+shortcut = "ctrl+w"
+state = "planned"
+
+[[item]]
+id = "file.close-all"
+group = "file"
+label = "draw.menu.file.close-all"
+command = "file.close-all"
+icon = "window-close"
+shortcut = "ctrl+alt+w"
+state = "planned"
+
+[[item]]
+id = "file.save"
+group = "file"
+label = "draw.menu.file.save"
+command = "file.save"
+icon = "document-save"
+shortcut = "ctrl+s"
+state = "planned"
+
+[[item]]
+id = "file.save-as"
+group = "file"
+label = "draw.menu.file.save-as"
+command = "file.save-as"
+icon = "document-save-as"
+shortcut = "ctrl+shift+s"
+state = "planned"
+
+[[item]]
+id = "file.save-copy"
+group = "file"
+label = "draw.menu.file.save-copy"
+command = "file.save-copy"
+icon = "document-save-as"
+shortcut = "ctrl+alt+s"
+state = "planned"
+
+[[item]]
+id = "file.revert"
+group = "file"
+label = "draw.menu.file.revert"
+command = "history.revert"
+icon = "document-revert"
+shortcut = "f12"
+state = "planned"
+
+[[item]]
+id = "file.export"
+group = "file"
+label = "draw.menu.file.export"
+command = "file.export"
+icon = "document-export"
+state = "planned"
+
+[[item]]
+id = "file.info"
+group = "file"
+label = "draw.menu.file.info"
+command = "file.properties"
+icon = "document-properties"
+shortcut = "ctrl+alt+shift+i"
+state = "planned"
+
+[[item]]
+id = "file.print"
+group = "file"
+label = "draw.menu.file.print"
+command = "print.run"
+icon = "document-print"
+shortcut = "ctrl+p"
+state = "planned"
+
+[[item]]
+id = "file.exit"
+group = "file"
+label = "draw.menu.file.exit"
+command = "app.exit"
+icon = "application-exit"
+state = "planned"
+
+[[item]]
+id = "edit.undo"
+group = "edit"
+label = "draw.menu.edit.undo"
+command = "history.undo"
+icon = "edit-undo"
+shortcut = "ctrl+z"
+state = "planned"
+
+[[item]]
+id = "edit.redo"
+group = "edit"
+label = "draw.menu.edit.redo"
+command = "history.redo"
+icon = "edit-redo"
+shortcut = "ctrl+shift+z"
+state = "planned"
+
+[[item]]
+id = "edit.cut"
+group = "edit"
+label = "draw.menu.edit.cut"
+command = "edit.cut"
+icon = "edit-cut"
+shortcut = "ctrl+x"
+state = "planned"
+
+[[item]]
+id = "edit.copy"
+group = "edit"
+label = "draw.menu.edit.copy"
+command = "edit.copy"
+icon = "edit-copy"
+shortcut = "ctrl+c"
+state = "planned"
+
+[[item]]
+id = "edit.paste"
+group = "edit"
+label = "draw.menu.edit.paste"
+command = "edit.paste"
+icon = "edit-paste"
+shortcut = "ctrl+v"
+state = "planned"
+
+[[item]]
+id = "edit.paste-in-place"
+group = "edit"
+label = "draw.menu.edit.paste-in-place"
+command = "edit.paste"
+variant = "in-place"
+icon = "edit-paste"
+shortcut = "ctrl+shift+v"
+state = "planned"
+
+[[item]]
+id = "edit.clear"
+group = "edit"
+label = "draw.menu.edit.clear"
+command = "edit.clear"
+icon = "edit-clear"
+shortcut = "delete"
+state = "planned"
+
+[[item]]
+id = "edit.duplicate"
+group = "edit"
+label = "draw.menu.edit.duplicate"
+command = "edit.duplicate"
+icon = "edit-copy"
+shortcut = "ctrl+d"
+state = "planned"
+
+[[item]]
+id = "edit.select-all"
+group = "edit"
+label = "draw.menu.edit.select-all"
+command = "edit.select-all"
+icon = "edit-select-all"
+shortcut = "ctrl+a"
+state = "planned"
+
+[[item]]
+id = "edit.deselect"
+group = "edit"
+label = "draw.menu.edit.deselect"
+command = "element.select"
+variant = "none"
+icon = "edit-select-none"
+shortcut = "ctrl+shift+a"
+state = "planned"
+
+[[item]]
+id = "edit.shortcuts"
+group = "edit"
+label = "draw.menu.edit.shortcuts"
+command = "help.shortcuts"
+icon = "preferences-desktop-keyboard-shortcuts"
+state = "planned"
+
+[[item]]
+id = "edit.preferences"
+group = "edit"
+label = "draw.menu.edit.preferences"
+command = "value.set"
+icon = "preferences-system"
+state = "planned"
+
+[[item]]
+id = "view.drawings"
+group = "view"
+label = "draw.menu.view.drawings"
+command = "drawing.list"
+icon = "view-list-details"
+state = "enabled"
+
+[[item]]
+id = "view.zoom-in"
+group = "view"
+label = "draw.menu.view.zoom-in"
+command = "view.zoom"
+variant = "in"
+icon = "zoom-in"
+shortcut = "ctrl+="
+state = "planned"
+
+[[item]]
+id = "view.zoom-out"
+group = "view"
+label = "draw.menu.view.zoom-out"
+command = "view.zoom"
+variant = "out"
+icon = "zoom-out"
+shortcut = "ctrl+-"
+state = "planned"
+
+[[item]]
+id = "view.fit"
+group = "view"
+label = "draw.menu.view.fit"
+command = "view.zoom"
+variant = "fit-all"
+icon = "zoom-fit-best"
+state = "planned"
+
+[[item]]
+id = "view.actual-size"
+group = "view"
+label = "draw.menu.view.actual-size"
+command = "view.zoom"
+variant = "actual"
+icon = "zoom-original"
+shortcut = "ctrl+1"
+state = "planned"
+
+[[item]]
+id = "view.guides-show"
+group = "view"
+label = "draw.menu.view.guides-show"
+command = "view.guides"
+variant = "show"
+icon = "view-guides"
+state = "planned"
+
+[[item]]
+id = "view.guides-lock"
+group = "view"
+label = "draw.menu.view.guides-lock"
+command = "view.guides"
+variant = "lock"
+icon = "changes-prevent"
+shortcut = "ctrl+alt+;"
+state = "planned"
+
+[[item]]
+id = "view.guides-clear"
+group = "view"
+label = "draw.menu.view.guides-clear"
+command = "view.guides"
+variant = "clear"
+icon = "edit-clear"
+state = "planned"
+
+[[item]]
+id = "view.new-window"
+group = "view"
+label = "draw.menu.view.new-window"
+command = "window.new"
+icon = "window-new"
+state = "planned"
+
+[[item]]
+id = "object.group"
+group = "object"
+label = "draw.menu.object.group"
+command = "element.group"
+icon = "object-group"
+shortcut = "ctrl+g"
+state = "planned"
+
+[[item]]
+id = "object.ungroup"
+group = "object"
+label = "draw.menu.object.ungroup"
+command = "element.ungroup"
+icon = "object-ungroup"
+shortcut = "ctrl+shift+g"
+state = "planned"
+
+[[item]]
+id = "object.bring-to-front"
+group = "object"
+label = "draw.menu.object.bring-to-front"
+command = "element.arrange"
+variant = "front"
+icon = "go-top"
+shortcut = "ctrl+shift+]"
+state = "planned"
+
+[[item]]
+id = "object.bring-forward"
+group = "object"
+label = "draw.menu.object.bring-forward"
+command = "element.arrange"
+variant = "forward"
+icon = "go-up"
+shortcut = "ctrl+]"
+state = "planned"
+
+[[item]]
+id = "object.send-backward"
+group = "object"
+label = "draw.menu.object.send-backward"
+command = "element.arrange"
+variant = "backward"
+icon = "go-down"
+shortcut = "ctrl+["
+state = "planned"
+
+[[item]]
+id = "object.send-to-back"
+group = "object"
+label = "draw.menu.object.send-to-back"
+command = "element.arrange"
+variant = "back"
+icon = "go-bottom"
+shortcut = "ctrl+shift+["
+state = "planned"
+
+[[item]]
+id = "object.rotate"
+group = "object"
+label = "draw.menu.object.rotate"
+command = "element.transform"
+variant = "rotate"
+icon = "object-rotate-right"
+state = "planned"
+
+[[item]]
+id = "object.scale"
+group = "object"
+label = "draw.menu.object.scale"
+command = "element.transform"
+variant = "scale"
+icon = "zoom-fit-best"
+state = "planned"
+
+[[item]]
+id = "object.lock"
+group = "object"
+label = "draw.menu.object.lock"
+command = "element.lock"
+icon = "changes-prevent"
+shortcut = "ctrl+2"
+state = "planned"
+
+[[item]]
+id = "object.insert-shape"
+group = "object"
+label = "draw.menu.object.insert-shape"
+command = "element.insert-shape"
+icon = "insert-object"
+state = "planned"
+
+[[item]]
+id = "shared.share"
+group = "shared"
+label = "draw.menu.shared.share"
+command = "share.open"
+icon = "emblem-shared"
+state = "planned"
+
+[[item]]
+id = "help.check-updates"
+group = "help"
+label = "draw.menu.help.check-updates"
+command = "store.check-updates"
+icon = "software-update-available"
+state = "planned"
+
+[[item]]
+id = "help.links"
+group = "help"
+label = "draw.menu.help.links"
+command = "help.links"
+icon = "help-browser"
+state = "planned"

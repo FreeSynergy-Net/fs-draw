@@ -1,0 +1,19 @@
+<!-- written after the sibling data package fs-recipes; regenerate with fs-blueprint at the pinned release (CHECKLIST.md) -->
+<component type="addon">
+  <id>net.freesynergy.Draw.draw-list</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <extends>net.freesynergy.Draw</extends>
+  <name>Draw List</name>
+  <summary>Draw: list</summary>
+  <requires>
+    <id version="0.0.1" compare="ge">net.freesynergy.Draw</id>
+  </requires>
+  <custom>
+    <value key="fs:frontend-id">draw-list</value>
+    <value key="fs:exec">fs-forms-run</value>
+    <value key="fs:layout">forms/draw-list.toml</value>
+    <value key="fs:covers">Drawing.list</value>
+    <value key="fs:contract">0.1</value>
+    <value key="fs:contract-id">0x947ed76b423b5481</value>
+  </custom>
+</component>

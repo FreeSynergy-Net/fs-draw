@@ -1,0 +1,90 @@
+# forms description of the frontend "draw-list": all drawings of the module drawing as a list (form rows@1.0.0: name, shapes); a row opens the drawing (draw-document).
+# IMPORT FORM ONLY (ADR 0096 point 6), Format 4. Description only, no code. Written 14.12.2026 (AI help: Claude Sonnet 5.5), modelled on fs-writers forms/D-F1-list.toml.
+# READ ONLY: no menu entry, action or binding names a command that writes. Commands: drawing.list (the rows), drawing.get (a row opens). The menu is the data file menu/draw-menu.toml.
+# Field names are the module's (catalog/forms.json of fs-module-drawing): name, shapes. UNVERIFIED against the real block catalog (not run yet): card in CHECKLIST.md.
+# Words: texts/en.mf2, texts/de.mf2 (names only here, no copy of the text).
+schema = 4
+kind = "frontend"
+id = "draw-list"
+extends = "net.freesynergy.Draw"
+exec = "fs-forms-run"
+title = "draw.list.title"
+style = "default"
+
+[[requires]]
+elem = "requires:1"
+contract = "drawing@>=0.0.1, <0.1.0"
+
+[[source]]
+elem = "source:1"
+n = 1
+contract = "drawing@>=0.0.1, <0.1.0"
+type = "Drawing"
+scope = "all"
+
+[[menu]]
+elem = "menu:0"
+kind = "standard-program"
+
+[[menu]]
+elem = "menu:9"
+kind = "standard-help"
+
+[[page]]
+elem = "page:list"
+page = "list"
+frame = "workbench"
+navigation = "list-detail"
+
+[[page.place]]
+elem = "block:list/main"
+at = "main"
+block = "grid"
+source = 1
+
+[[page.place.bind]]
+elem = "binding:list/main/label/0"
+slot = "label"
+nth = 0
+field = "name"
+role = "display"
+
+[[page.place.bind]]
+elem = "binding:list/main/columns/0"
+slot = "columns"
+nth = 0
+field = "shapes"
+role = "display"
+
+[[page.place]]
+elem = "block:list/empty"
+at = "empty"
+block = "empty-state"
+title = "draw.list.empty.title"
+text = "draw.list.empty.text"
+
+[[page.place]]
+elem = "block:list/partial"
+at = "partial"
+block = "partial-notice"
+
+[[action]]
+elem = "action:activate-open"
+at = "block:list/main"
+trigger = "activate"
+source = 1
+command = "drawing.get"
+
+[[view]]
+elem = "view:list"
+view = "list"
+
+# Sample data: no own set. The module's samples are the source (fixed source `drawing.sample`, assumed; CHECKLIST.md).
+[sample]
+anchor = { month = "2026-12", zone = "Europe/Berlin" }
+
+[[sample.set]]
+source = 1
+form = "rows@^1.0.0"
+type = "Drawing"
+fixed = "drawing.sample"

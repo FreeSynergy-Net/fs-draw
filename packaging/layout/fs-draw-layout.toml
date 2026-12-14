@@ -1,0 +1,19 @@
+# written after the sibling data package fs-recipes; regenerate with fs-blueprint at the pinned release (CHECKLIST.md)
+[layout]
+format = 2
+name = "fs-draw-layout"
+program = "draw"
+version = "0.0.3"
+host = "fs-forms-run"
+
+[[file]]
+role = "exchange"
+frontend = "draw-list"
+path = "forms/draw-list.toml"
+covers = "Drawing.list"
+
+[[file]]
+role = "exchange"
+frontend = "draw-document"
+path = "forms/draw-document.toml"
+covers = "Drawing.get"
