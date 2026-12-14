@@ -28,4 +28,7 @@ These are the open items for this repo (CLAUDE.md section 6). Tick the existing 
 - [ ] 14.12. Windows: release caller keeps `windows-targets: "x86_64"` as the sibling data packages; confirm the smoke test starts `fs-draw` there once a package exists
 - [ ] 14.12. NOT verified: the window in a real session with the installed package; only the TOML syntax of every file
 
+- [ ] K1 (MB-6): the engine move copies `fs-draw-core` from commit fe521c79 (tag v0.0.2) of the legacy code and names that commit in the commit message; the legacy code stays on history/`v0.0.2` until then (the branch removes 138 `.rs` files of the old engine from `main`; history keeps them)
+- [ ] K2 (the old program stays usable until the new one replaces it): NO tag and NO release of fs-draw before fs-module-drawing can edit (slice D2); a release now would replace the v0.0.2 editor by a read-only viewer
+
 Prepared with the help of an AI assistant (Claude).
