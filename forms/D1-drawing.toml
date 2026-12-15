@@ -77,3 +77,41 @@ view = "canvas"
 [sample]
 seed = 44
 anchor = { month = "2026-12", zone = "Europe/Berlin" }
+
+# Interim words for the window: the host reads only [[message]] rows of the description today (the reader of text objects, texts/*.mf2, is a card in CHECKLIST.md). The text of each key stays defined in texts/; these rows copy it and end with that reader.
+
+[[message]]
+elem = "message:draw-title/de"
+key = "draw-title"
+lang = "de"
+text = "FreeSynergy Zeichnen"
+
+[[message]]
+elem = "message:draw-title/en"
+key = "draw-title"
+lang = "en"
+text = "FreeSynergy Draw"
+
+[[message]]
+elem = "message:draw-empty-title/de"
+key = "draw-empty-title"
+lang = "de"
+text = "Noch keine Zeichnungen"
+
+[[message]]
+elem = "message:draw-empty-title/en"
+key = "draw-empty-title"
+lang = "en"
+text = "No drawings yet"
+
+[[message]]
+elem = "message:draw-empty-text/de"
+key = "draw-empty-text"
+lang = "de"
+text = "Eine Zeichnung, die du machst oder bekommst, erscheint hier."
+
+[[message]]
+elem = "message:draw-empty-text/en"
+key = "draw-empty-text"
+lang = "en"
+text = "A drawing you make or receive shows up here."

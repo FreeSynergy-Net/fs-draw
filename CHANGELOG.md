@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Interim `[[message]]` rows in the forms file so the window shows words, not keys (CHECKLIST.md has the card that removes them). Written with the help of Claude (Anthropic).
+
 - The forms description opens against the real host (starter main 0.7.0, forms 0.9.0): words fixed (see CHECKLIST.md for what is still left out). Written with the help of Claude (Anthropic).
 
 ## 0.0.2

@@ -14,3 +14,4 @@ The program is a description over `fs-module-drawing` (rule 12). The legacy crat
 - [ ] Windows: the release caller builds the x86_64 MSI (data kind); confirm the smoke test starts it there
 - [ ] Add `[contract]` and `[ci]` blocks of scaffold.toml once the module contract has an id and the CI pin is chosen
 - [ ] The window opens on the real host (starter main 0.7.0, forms 0.9.0) with `navigation = "list-detail"` and the list as `grid`; the main place still names the block `canvas`, which the components contract does not have yet (host-error-block-unknown; C4 builds it, the block description is c7's). Put the shapes view back on it when it exists (16.12.2026)
+- [ ] The `[[message]]` rows at the end of the forms file copy texts/*.mf2 so the window shows words, not keys (16.12.2026); delete them when the host reads the text objects of `texts/` (CUT-text-objects reader; owner: forms)
