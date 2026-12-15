@@ -1,0 +1,6 @@
+# Words of the draw program (Unicode MessageFormat 2), one entry per key used in forms/. Source of truth; `fs-release pack-texts` packs it.
+# Icon names (freedesktop): list-add (New drawing, from slice D2). No icon files here.
+draw-title = FreeSynergy Draw
+menu-drawing = Drawing
+draw-empty-title = No drawings yet
+draw-empty-text = A drawing you make or receive shows up here.

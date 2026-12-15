@@ -1,0 +1,36 @@
+# Blueprint of fs-draw (schema 2). Description-only package (rule 12: a program holds descriptions only).
+# Slice D1 (15.12.2026): the list of drawings and ONE drawing shown read-only on the canvas. No editing yet (D2), no SVG exchange yet (AC-2).
+# The legacy crates in crates/ stay until the module fs-module-drawing holds the engine (MB-6/WB-5) and the legacy drop list is accepted; they are deleted in the LAST commit of this work.
+schema = 2
+
+[program]
+name = "draw"
+version = "0.0.3"
+skeleton = "0.1.0"
+capability = "drawings"
+categories = ["Graphics"]
+summary = { en = "Vector drawings", de = "Vektorzeichnungen" }
+description = { en = "Look at your drawings: shapes, paths and text on a canvas that pans and zooms.", de = "Eigene Zeichnungen ansehen: Formen, Pfade und Text auf einer Fläche, die sich verschieben und zoomen lässt." }
+
+# The vector content: module drawing (repo fs-module-drawing; until it is merged: branch unreviewed/mb6-core-move-b, head 84bdb536).
+# Capability keys used here: drawing.list, drawing.get (slice D1, read only); drawing.create, drawing.edit exist but are used from slice D2.
+# Sample data: the module ships four sample drawings (crates/fs-drawing-module/data/samples.toml); defined once there, never copied here.
+[[module]]
+name = "drawing"
+kind = "standard"
+version = "0.0.1"
+
+# The canvas (pan, zoom, shapes drawn at positions): component fs-components-canvas of fs-kernel-components. NOT BUILT YET (WB-3, c4); no rev is named.
+[[module]]
+name = "canvas"
+kind = "component"
+version = "0.0.0"
+
+[[type]]
+name = "Drawing"
+module = "drawing"
+
+[[frontend]]
+standard = "draw-canvas"
+layout = "forms/D1-drawing.toml"
+covers = "all"

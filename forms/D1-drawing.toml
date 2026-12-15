@@ -1,0 +1,79 @@
+# forms description of the frontend "draw-canvas": the list of drawings and ONE drawing on the canvas, read only (forms rows and single-record of the module drawing).
+# IMPORT FORM ONLY (ADR 0096 point 6), Format 4. Description only, no code. Written 15.12.2026 (AI help: Claude Sonnet 5.5), modelled on fs-whiteboard/forms/W1-cards-on-canvas.toml (slice D1 of CUT-whiteboard-drawing, WB-6).
+# Commands are the keys of the module drawing: drawing.list, drawing.get. Editing (drawing.create, drawing.edit) is slice D2.
+# Words are text objects in texts/ (en, de). Icon names are in the comments of texts/en.mf2, never files.
+# UNVERIFIED against the real block catalog (not run yet): block "canvas" (fs-components-canvas, not built); the form single-record shows the shapes as rows until then: cards in CHECKLIST.md.
+schema = 4
+kind = "frontend"
+id = "draw-canvas"
+extends = "net.freesynergy.Draw"
+exec = "fs-forms-run"
+title = "draw-title"
+style = "default"
+
+[[requires]]
+elem = "requires:1"
+contract = "drawing@>=0.0.1, <0.1.0"
+
+# Source 1: the drawings (one row per drawing: name, number of shapes).
+[[source]]
+elem = "source:1"
+n = 1
+contract = "drawing@>=0.0.1, <0.1.0"
+type = "Drawing"
+scope = "rows"
+
+# Source 2: one drawing (name, canvas size, every shape), the id comes from the selected row of source 1.
+[[source]]
+elem = "source:2"
+n = 2
+contract = "drawing@>=0.0.1, <0.1.0"
+type = "Drawing"
+scope = "single-record"
+
+[[menu]]
+elem = "menu:0"
+kind = "standard-program"
+
+[[menu]]
+elem = "menu:9"
+kind = "standard-help"
+
+[[page]]
+elem = "page:drawings"
+page = "drawings"
+frame = "workbench"
+navigation = "master-detail"
+
+[[page.place]]
+elem = "block:drawings/list"
+at = "side"
+block = "list"
+source = 1
+
+[[page.place]]
+elem = "block:drawings/main"
+at = "main"
+block = "canvas"
+source = 2
+
+[[page.place]]
+elem = "block:drawings/empty"
+at = "empty"
+block = "empty-state"
+title = "draw-empty-title"
+text = "draw-empty-text"
+
+[[page.place]]
+elem = "block:drawings/partial"
+at = "partial"
+block = "partial-notice"
+
+[[view]]
+elem = "view:drawings"
+view = "canvas"
+
+# Sample data: the four sample drawings of the module drawing, defined ONCE there (card: fixed source id `drawing.sample`); this window only points to it.
+[sample]
+seed = 44
+anchor = { month = "2026-12", zone = "Europe/Berlin" }

@@ -1,0 +1,5 @@
+# Wörter des Zeichenprogramms (Unicode MessageFormat 2), ein Eintrag je Schlüssel in forms/. Quelle der Wahrheit; `fs-release pack-texts` packt sie.
+draw-title = FreeSynergy Zeichnen
+menu-drawing = Zeichnung
+draw-empty-title = Noch keine Zeichnungen
+draw-empty-text = Eine Zeichnung, die du machst oder bekommst, erscheint hier.

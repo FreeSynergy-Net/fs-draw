@@ -1,0 +1,15 @@
+# Checklist fs-draw
+
+The program is a description over `fs-module-drawing` (rule 12). The legacy crates in `crates/` stay usable until the new package replaces them.
+
+- [ ] Component `fs-components-canvas` (pan, zoom, shapes at positions): not built yet, no rev; then name its rev in scaffold.toml (owner: c4, WB-3)
+- [ ] Forms/block catalog: register block `canvas` (draws the shapes of a drawing) and check D1 with `fs-starter --sample-data --picture` (owner: c2, forms)
+- [ ] fs-blueprint catalog knows the module `drawing` and the capability `drawings` in `schema/capabilities.txt` (owner: c1, c3 row for the keys)
+- [ ] Sample data: fixed source id `drawing.sample` in fs-module-drawing, then replace the `[sample]` block here by a `[[sample.set]]` pointing to it
+- [ ] fs-module-drawing merged to main (now branch `unreviewed/mb6-core-move-b`, head 84bdb536): then pin its tag in scaffold.toml
+- [ ] The program opens as the command `fs-draw`: the starter must start `fs-forms-run` with this blueprint (owner: forms); until then the legacy binary of this name is the window
+- [ ] D2: editing (`drawing.create`, `drawing.edit`) through canvas events; undo; tools, selection, move, colours (style names from the style layer)
+- [ ] SVG import and export (`fs-format-svg`, AC-2 in the module)
+- [ ] LAST COMMIT of this work: delete the legacy crates (`crates/`, `Cargo.toml`, `Cargo.lock`, `clippy.toml`, `scripts/`), only after fs-module-drawing holds the moved engine (MB-6 stage 2), the canvas component exists (WB-3) and c6's drop list (`c6/mb6/DROPPED.md`) is accepted; then rewrite README.md (it still describes the legacy window)
+- [ ] Windows: the release caller builds the x86_64 MSI (data kind); confirm the smoke test starts it there
+- [ ] Add `[contract]` and `[ci]` blocks of scaffold.toml once the module contract has an id and the CI pin is chosen
