@@ -4,7 +4,7 @@ The program is a description over `fs-module-drawing` (rule 12). The legacy crat
 
 - [ ] Component `fs-components-canvas` (pan, zoom, shapes at positions): not built yet, no rev; then name its rev in scaffold.toml (owner: c4, WB-3)
 - [ ] Forms/block catalog: register block `canvas` (draws the shapes of a drawing) and check D1 with `fs-starter --sample-data --picture` (owner: c2, forms)
-- [ ] fs-blueprint catalog knows the module `drawing` and the capability `drawings` in `schema/capabilities.txt` (owner: c1, c3 row for the keys)
+- [ ] fs-blueprint catalog knows the module `drawing` and the capability `drawing` in `schema/capabilities.txt` (owner: c1, c3 row for the keys)
 - [ ] Sample data: fixed source id `drawing.sample` in fs-module-drawing, then replace the `[sample]` block here by a `[[sample.set]]` pointing to it
 - [ ] fs-module-drawing merged to main (now branch `unreviewed/mb6-core-move-b`, head 84bdb536): then pin its tag in scaffold.toml
 - [ ] The program opens as the command `fs-draw`: the starter must start `fs-forms-run` with this blueprint (owner: forms); until then the legacy binary of this name is the window

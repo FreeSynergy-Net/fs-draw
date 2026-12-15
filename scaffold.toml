@@ -7,7 +7,7 @@ schema = 2
 name = "draw"
 version = "0.0.3"
 skeleton = "0.1.0"
-capability = "drawings"
+capability = "drawing"
 categories = ["Graphics"]
 summary = { en = "Vector drawings", de = "Vektorzeichnungen" }
 description = { en = "Look at your drawings: shapes, paths and text on a canvas that pans and zooms.", de = "Eigene Zeichnungen ansehen: Formen, Pfade und Text auf einer Fläche, die sich verschieben und zoomen lässt." }
