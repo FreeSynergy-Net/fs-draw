@@ -43,12 +43,12 @@ kind = "standard-help"
 elem = "page:drawings"
 page = "drawings"
 frame = "workbench"
-navigation = "master-detail"
+navigation = "list-detail"
 
 [[page.place]]
 elem = "block:drawings/list"
 at = "side"
-block = "list"
+block = "grid"
 source = 1
 
 [[page.place]]

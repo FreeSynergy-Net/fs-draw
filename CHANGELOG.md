@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- The forms description opens against the real host (starter main 0.7.0, forms 0.9.0): words fixed (see CHECKLIST.md for what is still left out). Written with the help of Claude (Anthropic).
+
 ## 0.0.2
 
 ### English
