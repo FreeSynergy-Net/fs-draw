@@ -119,6 +119,14 @@ trigger = "resize"
 source = 2
 command = "drawing.shape.place.set"
 
+# Drawing out a frame with the frame tool (slot `create`, arguments kind, rule, x1, y1, x2, y2: the rule `box` reads the two points as a box, `segment` as the ends of a line) adds one shape; the module reads the two points per kind.
+[[action]]
+elem = "action:shape-create"
+at = "block:drawings/main"
+trigger = "create"
+source = 2
+command = "drawing.shape.add"
+
 [[view]]
 elem = "view:drawings"
 view = "canvas"
