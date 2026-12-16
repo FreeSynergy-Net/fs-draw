@@ -1,6 +1,6 @@
 # forms description of the frontend "draw-canvas": the list of drawings and ONE drawing on the canvas, read only (forms rows and single-record of the module drawing).
 # IMPORT FORM ONLY (ADR 0096 point 6), Format 4. Description only, no code. Written 15.12.2026 (AI help: Claude Sonnet 5.5), modelled on fs-whiteboard/forms/W1-cards-on-canvas.toml (slice D1 of CUT-whiteboard-drawing, WB-6).
-# Commands are the keys of the module drawing: drawing.list, drawing.get. Editing (drawing.create, drawing.edit) is slice D2.
+# Commands are the keys of the module drawing: drawing.list, drawing.get; slice D2 adds drawing.create, drawing.shape.place.set, drawing.shape.remove, drawing.import, drawing.export.
 # Words are text objects in texts/ (en, de). Icon names are in the comments of texts/en.mf2, never files.
 # UNVERIFIED against the real block catalog (not run yet): block "canvas" (fs-components-canvas, not built); the form single-record shows the shapes as rows until then: cards in CHECKLIST.md.
 schema = 4
@@ -34,6 +34,41 @@ scope = "single-record"
 [[menu]]
 elem = "menu:0"
 kind = "standard-program"
+
+[[menu]]
+elem = "menu:1"
+kind = "menu"
+label = "menu-drawing"
+
+[[menu.entries]]
+elem = "menu:1.0"
+kind = "command"
+label = "menu-new-drawing"
+source = 1
+command = "drawing.create"
+key = "ctrl+n"
+
+[[menu.entries]]
+elem = "menu:1.1"
+kind = "command"
+label = "menu-remove-shape"
+source = 2
+command = "drawing.shape.remove"
+key = "delete"
+
+[[menu.entries]]
+elem = "menu:1.2"
+kind = "command"
+label = "menu-import-svg"
+source = 2
+command = "drawing.import"
+
+[[menu.entries]]
+elem = "menu:1.3"
+kind = "command"
+label = "menu-export-svg"
+source = 2
+command = "drawing.export"
 
 [[menu]]
 elem = "menu:9"
@@ -76,6 +111,21 @@ at = "block:drawings/empty"
 trigger = "activate"
 source = 1
 command = "drawing.create"
+
+# Dragging a shape (slot `move`) or its handles (slot `resize`) writes the whole new frame of that one shape (module command place.set: id, x, y, width, height, expected revision of the drawing).
+[[action]]
+elem = "action:shape-move"
+at = "block:drawings/main"
+trigger = "move"
+source = 2
+command = "drawing.shape.place.set"
+
+[[action]]
+elem = "action:shape-resize"
+at = "block:drawings/main"
+trigger = "resize"
+source = 2
+command = "drawing.shape.place.set"
 
 [[view]]
 elem = "view:drawings"
@@ -123,3 +173,63 @@ elem = "message:draw-empty-text/en"
 key = "draw-empty-text"
 lang = "en"
 text = "A drawing you make or receive shows up here."
+
+[[message]]
+elem = "message:menu-drawing/de"
+key = "menu-drawing"
+lang = "de"
+text = "Zeichnung"
+
+[[message]]
+elem = "message:menu-drawing/en"
+key = "menu-drawing"
+lang = "en"
+text = "Drawing"
+
+[[message]]
+elem = "message:menu-new-drawing/de"
+key = "menu-new-drawing"
+lang = "de"
+text = "Neue Zeichnung"
+
+[[message]]
+elem = "message:menu-new-drawing/en"
+key = "menu-new-drawing"
+lang = "en"
+text = "New drawing"
+
+[[message]]
+elem = "message:menu-remove-shape/de"
+key = "menu-remove-shape"
+lang = "de"
+text = "Form entfernen"
+
+[[message]]
+elem = "message:menu-remove-shape/en"
+key = "menu-remove-shape"
+lang = "en"
+text = "Remove shape"
+
+[[message]]
+elem = "message:menu-import-svg/de"
+key = "menu-import-svg"
+lang = "de"
+text = "SVG importieren"
+
+[[message]]
+elem = "message:menu-import-svg/en"
+key = "menu-import-svg"
+lang = "en"
+text = "Import SVG"
+
+[[message]]
+elem = "message:menu-export-svg/de"
+key = "menu-export-svg"
+lang = "de"
+text = "SVG exportieren"
+
+[[message]]
+elem = "message:menu-export-svg/en"
+key = "menu-export-svg"
+lang = "en"
+text = "Export SVG"

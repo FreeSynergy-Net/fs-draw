@@ -8,7 +8,7 @@ The program is a description over `fs-module-drawing` (rule 12).
 - [ ] Sample data: fixed source id `drawing.sample` in fs-module-drawing, then replace the `[sample]` block here by a `[[sample.set]]` pointing to it
 - [ ] fs-module-drawing merged to main (now branch `unreviewed/mb6-core-move-b`, head 84bdb536): then pin its tag in scaffold.toml
 - [ ] The program opens as the command `fs-draw`: the starter must start `fs-forms-run` with this blueprint (owner: forms)
-- [ ] D2: editing (`drawing.create`, `drawing.edit`) through canvas events; undo; tools, selection, move, colours (style names from the style layer)
+- [ ] D2: editing. Done 16.12.2026 in the description: menu entries (new drawing, remove shape, import and export SVG) and the actions `move` and `resize` -> `drawing.shape.place.set`. Still open: the action that creates a shape from the frame tool (needs the new frame slot word of C4 in contract/triggers.toml), undo, selection colours (style names from the style layer), and a check against the real canvas block (c7, branch unreviewed/canvas-block-r5).
 - [ ] SVG import and export (`fs-format-svg`, AC-2 in the module)
 - [x] 2026-12-16 LAST COMMIT of this work: delete the legacy crates and rewrite README.md (no old version is kept usable)
 - [ ] Windows: the release caller builds the x86_64 MSI (data kind); confirm the smoke test starts it there
