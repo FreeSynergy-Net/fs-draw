@@ -4,7 +4,7 @@ A program for vector drawings. It holds no code of its own: it is a description 
 
 ## State
 
-Working version, only lightly tested, may change. Not released. The window shows the list, an empty canvas and the drawing tools; it needs a starter newer than 0.9.0, and no editing gesture has been tried. Open items: [CHECKLIST.md](CHECKLIST.md).
+Working version, only lightly tested, may change. Not released. The window shows the list, an empty canvas and the drawing tools; it needs fs-starter 0.10.0 or newer, and no editing gesture has been tried. Open items: [CHECKLIST.md](CHECKLIST.md).
 
 The earlier program (own engine, server and window) stays in the history at tag `v0.0.2`.
 
