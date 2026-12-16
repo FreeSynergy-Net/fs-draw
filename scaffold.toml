@@ -9,7 +9,7 @@ skeleton = "0.1.0"
 capability = "drawing"
 categories = ["Graphics"]
 summary = { en = "Vector drawings", de = "Vektorzeichnungen" }
-description = { en = "Look at your drawings: shapes, paths and text on a canvas that pans and zooms.", de = "Eigene Zeichnungen ansehen: Formen, Pfade und Text auf einer Fläche, die sich verschieben und zoomen lässt." }
+description = { en = "A list of your drawings (early working version; the canvas and editing are not ready).", de = "Eine Liste eigener Zeichnungen (früher Arbeitsstand; Zeichenfläche und Bearbeiten sind noch nicht fertig)." }
 
 # The vector content: module drawing (repo fs-module-drawing, tag v0.0.2).
 # Capability keys used here: drawing.list, drawing.get (slice D1, read only); drawing.create, drawing.edit exist but are used from slice D2.
