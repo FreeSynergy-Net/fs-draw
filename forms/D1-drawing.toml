@@ -1,8 +1,8 @@
-# forms description of the frontend "draw-canvas": the list of drawings and ONE drawing on the canvas, read only (forms rows and single-record of the module drawing).
+# forms description of the frontend "draw-canvas": the list of drawings and ONE drawing on the canvas, with the edit actions of slice D2 (forms rows and frame-kinds of the module drawing).
 # IMPORT FORM ONLY (ADR 0096 point 6), Format 4. Description only, no code. Written 15.12.2026 (AI help: Claude Sonnet 5.5), modelled on fs-whiteboard/forms/W1-cards-on-canvas.toml (slice D1 of CUT-whiteboard-drawing, WB-6).
 # Commands are the keys of the module drawing: drawing.list, drawing.get; slice D2 adds drawing.create, drawing.shape.place.set, drawing.shape.remove, drawing.import, drawing.export.
 # Words are text objects in texts/ (en, de). Icon names are in the comments of texts/en.mf2, never files.
-# UNVERIFIED against the real block catalog (not run yet): block "canvas" (fs-components-canvas, not built); the form single-record shows the shapes as rows until then: cards in CHECKLIST.md.
+# Opens with a host on forms 0.11.0 or newer (block "canvas" of components 0.9.1+). No gesture has been tried yet: cards in CHECKLIST.md.
 schema = 4
 kind = "frontend"
 id = "draw-canvas"
