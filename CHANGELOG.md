@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- **The old program is removed.** The engine, server, own window and starter of 0.0.2 are no longer in this repository (their code stays at tag v0.0.2). FreeSynergy Draw is now a data package: a description over the module `drawing`. Boards in the old own JSON format are not imported. Working version, only lightly tested, may change; not released. Written with the help of Claude Sonnet 5.5 (Anthropic).
+
 - Interim `[[message]]` rows in the forms file so the window shows words, not keys (CHECKLIST.md has the card that removes them). Written with the help of Claude (Anthropic).
 
 - The forms description opens against the real host (starter main 0.7.0, forms 0.9.0): words fixed (see CHECKLIST.md for what is still left out). Written with the help of Claude (Anthropic).

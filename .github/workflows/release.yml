@@ -1,3 +1,5 @@
+# Release of the data package fs-draw on a version tag (fs-tool-release caller, pinned): ONE noarch RPM `fs-draw` (kind data, built from scaffold.toml) and one Windows MSI.
+# No binary, no Cargo package: the program is data (forms/, styles/) plus the modules named in scaffold.toml.
 name: release
 on:
   push: { tags: ["v*"] }
@@ -9,16 +11,13 @@ permissions:
   packages: write
 jobs:
   release:
-    uses: FreeSynergy-Net/fs-tool-release/.github/workflows/release.yml@d4eb70c626d126e06057d2fd66dd697a3b1e840e
+    uses: FreeSynergy-Net/fs-tool-release/.github/workflows/release.yml@d987828f2cc4b0f264047ca77f720850b581641e
     with:
-      binaries: fs-draw,fs-draw-simple
-      cargo-package: fs-draw-bin
-      ignore-binaries: fs-draw-server   # the server alone; `fs-draw serve` holds it
+      kind: data
       name: fs-draw
-      kind: app
-      app-id: net.freesynergy.Draw
+      binaries: ""
       macos: false
-      windows-targets: ""   # Unix sockets and Unix paths for now
+      windows-targets: "x86_64"
     secrets:
       GPG_PRIVATE_KEY: ${{ secrets.GPG_PRIVATE_KEY }}
       GPG_PASSPHRASE: ${{ secrets.GPG_PASSPHRASE }}
