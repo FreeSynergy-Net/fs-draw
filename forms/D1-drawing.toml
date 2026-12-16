@@ -69,6 +69,14 @@ elem = "block:drawings/partial"
 at = "partial"
 block = "partial-notice"
 
+# An empty list offers its first step (the command of the module; the host asks what the command needs).
+[[action]]
+elem = "action:create"
+at = "block:drawings/empty"
+trigger = "activate"
+source = 1
+command = "drawing.create"
+
 [[view]]
 elem = "view:drawings"
 view = "canvas"
