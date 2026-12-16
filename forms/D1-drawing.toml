@@ -133,7 +133,7 @@ elem = "action:shape-create"
 at = "block:drawings/main"
 trigger = "create"
 source = 2
-command = "drawing.shape.add"
+command = "drawing.shape.frame"
 
 [[view]]
 elem = "view:drawings"
