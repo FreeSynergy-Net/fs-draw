@@ -3,3 +3,7 @@ draw-title = FreeSynergy Zeichnen
 menu-drawing = Zeichnung
 draw-empty-title = Noch keine Zeichnungen
 draw-empty-text = Eine Zeichnung, die du machst oder bekommst, erscheint hier.
+menu-new-drawing = Neue Zeichnung
+menu-remove-shape = Form entfernen
+menu-import-svg = SVG importieren
+menu-export-svg = SVG exportieren

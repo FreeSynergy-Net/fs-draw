@@ -4,3 +4,7 @@ draw-title = FreeSynergy Draw
 menu-drawing = Drawing
 draw-empty-title = No drawings yet
 draw-empty-text = A drawing you make or receive shows up here.
+menu-new-drawing = New drawing
+menu-remove-shape = Remove shape
+menu-import-svg = Import SVG
+menu-export-svg = Export SVG
