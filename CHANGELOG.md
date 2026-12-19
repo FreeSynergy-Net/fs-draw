@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.0.4
+
+The release build of 0.0.3 failed (the blueprint catalog of the tool did not know the capability `drawing`); this release has the same content as 0.0.3 on a tool commit that knows it, plus the generated files (Windows check, packaging). Working version, not tried.
+
 ## 0.0.3
 
 - **Working version, not tried.** First release of the new data package: it shows the list of drawings and one drawing from the module `drawing` (v0.0.2). Not tried here: opening it in the starter, editing, canvas events, Windows. It needs the installer to bring the module `drawing`. Known gaps are cards in CHECKLIST.md. Written with the help of Claude Sonnet 5.5 (Anthropic).

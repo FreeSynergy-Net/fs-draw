@@ -4,7 +4,7 @@ schema = 2
 
 [program]
 name = "draw"
-version = "0.0.3"
+version = "0.0.4"
 starter_min = "0.10.0"
 skeleton = "0.1.0"
 capability = "drawing"
@@ -22,7 +22,7 @@ id = "0x808941262b5b426f"
 provides = []
 
 [ci]
-release = "d987828f2cc4b0f264047ca77f720850b581641e"
+release = "13710af2f30609806fee1d98ebd6cbc46c062174"
 
 [[module]]
 name = "drawing"
