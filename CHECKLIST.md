@@ -23,3 +23,5 @@ The program is a description over `fs-module-drawing` (rule 12).
 - [ ] The side list is too narrow for a grid (headers cut to `Per...`, `col...`, third column cut off): a minimum width of the side pane, or a `list` block that draws the AI mark (it is locked with `mark-not-drawn` today) (owner: fs-components / forms)
 - [ ] The canvas is blank with `--sample-data`: the sample records hold no shapes; show the module's sample drawings (card `drawing.sample`)
 - [ ] Before a tag: show once that dragging or drawing a frame writes through the module (not tried so far)
+
+- [ ] 19.12. Released as 0.0.4 and served, working version, NOT tried (`dnf install fs-draw`): opening in the starter, editing and Windows were never run by hand. The tag v0.0.3 stays untouched with a red release run (tool catalog lacked the capability `drawing`); 0.0.4 is the first served version.
