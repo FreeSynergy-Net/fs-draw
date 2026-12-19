@@ -1,6 +1,8 @@
 # Changelog
 
-## Unreleased
+## 0.0.3
+
+- **Working version, not tried.** First release of the new data package: it shows the list of drawings and one drawing from the module `drawing` (v0.0.2). Not tried here: opening it in the starter, editing, canvas events, Windows. It needs the installer to bring the module `drawing`. Known gaps are cards in CHECKLIST.md. Written with the help of Claude Sonnet 5.5 (Anthropic).
 
 - **The old program is removed.** The engine, server, own window and starter of 0.0.2 are no longer in this repository (their code stays at tag v0.0.2). FreeSynergy Draw is now a data package: a description over the module `drawing`. Boards in the old own JSON format are not imported. Working version, only lightly tested, may change; not released. Written with the help of Claude Sonnet 5.5 (Anthropic).
 
