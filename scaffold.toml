@@ -22,7 +22,7 @@ id = "0x808941262b5b426f"
 provides = []
 
 [ci]
-release = "13710af2f30609806fee1d98ebd6cbc46c062174"
+release = "55aca0ac5ca2bdeceb3e219f901a34a1d4de233f"
 
 [[module]]
 name = "drawing"

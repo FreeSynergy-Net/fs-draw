@@ -2,7 +2,7 @@
 
 ## 0.0.4
 
-The release build of 0.0.3 failed (the blueprint catalog of the tool did not know the capability `drawing`); this release has the same content as 0.0.3 on a tool commit that knows it, plus the generated files (Windows check, packaging). Working version, not tried.
+The release build of 0.0.3 failed (the blueprint catalog of the tool did not know the capability `drawing`); this release has the same content as 0.0.3 on a tool commit (55aca0ac, whose internal pins also know it), plus the generated files (Windows check, packaging). Working version, not tried.
 
 ## 0.0.3
 
