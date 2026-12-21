@@ -62,3 +62,9 @@ The program is a description over `fs-module-drawing` (rule 12).
 - [ ] 21.12. Whiteboard and presentation are two separate programs next to draw, on the same draw module (ADR amendments 0076 and 0087 follow) · Decided 01.12.; the programs must be created. (decision needed)
 - [ ] 21.12. Windows: the release caller builds the x86_64 MSI (data kind), and the smoke test must start it there
 - [ ] 21.12. Work on branch p1-description · The fs-draw page names the branch p1-description at commit 2a3ed17; the branch is not landed (started)
+- [ ] 21.12. Check the editing against the real canvas block · Verify the editing against the real canvas block. (started)
+- [ ] 21.12. Draw plan packages D0 to D11 · D0 leftovers; D5 canvas (waited for the Blinc catch-up, now landed); D8 JPEG XL measurement on Windows (progressive decoding, camera JPEG sizes); the chain stays behind tasks, settings and calendars, a second reading is needed before D1, and the vector library must be watched and tied to the Blinc wgpu version.
+- [ ] 21.12. Draw program edit window proof · Prove the edit window through a real window with an isolated runtime directory; the drawn frame writes through the module.
+- [ ] 21.12. Draw program first look · There is no start line yet: the side list is cut off, headers are raw, the canvas is blank; the gesture proof is open.
+- [ ] 21.12. Draw tag v0.0.2 gates · Windows green at the tag head, and the pinned source gate must accept the craft libraries.
+- [ ] 21.12. Drawing editor commands differ · One side wants move and resize commands, the other a place command; one must be chosen. (decision needed)
