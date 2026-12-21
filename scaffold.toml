@@ -10,7 +10,7 @@ skeleton = "0.1.0"
 capability = "drawing"
 categories = ["Graphics"]
 summary = { en = "Vector drawings", de = "Vektorzeichnungen" }
-description = { en = "A list of your drawings (early working version; the canvas and editing are not ready).", de = "Eine Liste eigener Zeichnungen (früher Arbeitsstand; Zeichenfläche und Bearbeiten sind noch nicht fertig)." }
+description = { en = "A program for vector drawings. The window shows the list of your drawings, an empty canvas and the drawing tools, but no editing gesture has been tried yet, and SVG import and export are not there. Not released yet.", de = "Ein Programm für Vektorzeichnungen. Das Fenster zeigt die Liste deiner Zeichnungen, eine leere Zeichenfläche und die Zeichenwerkzeuge; ob das Bearbeiten funktioniert, ist noch nicht ausprobiert, und SVG-Import und -Export gibt es noch nicht. Noch nicht veröffentlicht." }
 
 # The vector content: module drawing (repo fs-module-drawing, tag v0.0.2).
 # Capability keys used here: drawing.list, drawing.get (slice D1, read only); drawing.create, drawing.edit exist but are used from slice D2.
