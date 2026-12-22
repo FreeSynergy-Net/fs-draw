@@ -13,13 +13,13 @@ style = "default"
 
 [[requires]]
 elem = "requires:1"
-contract = "drawing@>=0.0.1, <0.1.0"
+contract = "drawing@>=0.1.0, <0.2.0"
 
 # Source 1: the drawings (one row per drawing: name, number of shapes).
 [[source]]
 elem = "source:1"
 n = 1
-contract = "drawing@>=0.0.1, <0.1.0"
+contract = "drawing@>=0.1.0, <0.2.0"
 type = "Drawing"
 scope = "rows"
 
@@ -27,7 +27,7 @@ scope = "rows"
 [[source]]
 elem = "source:2"
 n = 2
-contract = "drawing@>=0.0.1, <0.1.0"
+contract = "drawing@>=0.1.0, <0.2.0"
 type = "Drawing"
 scope = "single-record"
 

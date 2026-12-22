@@ -62,3 +62,5 @@ The program is a description over `fs-module-drawing` (rule 12).
 - [ ] 21.12. Whiteboard and presentation are two separate programs next to draw, on the same draw module (ADR amendments 0076 and 0087 follow) · Decided 01.12.; the programs must be created. (decision needed)
 - [ ] 21.12. Windows: the release caller builds the x86_64 MSI (data kind), and the smoke test must start it there
 - [ ] 21.12. Work on branch p1-description · The fs-draw page names the branch p1-description at commit 2a3ed17; the branch is not landed (started)
+- [x] 2026-12-22 The contract range of the forms is `drawing@>=0.1.0, <0.2.0`: the module serves contract 0.1.0, so the earlier `<0.1.0` could never match a real service
+- [ ] Sample works: the module ships four drawings as data (`crates/fs-drawing-module/data/samples.toml`, source id `drawing.sample`, CC0, house, traffic light, flowchart, logo); the canvas stays blank here until the host's shelf serves a module's own sample set (C5, host 0.3.0); then drop the `[sample]` seed of the forms file
