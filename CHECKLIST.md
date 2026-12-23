@@ -64,3 +64,15 @@ The program is a description over `fs-module-drawing` (rule 12).
 - [ ] 21.12. Work on branch p1-description · The fs-draw page names the branch p1-description at commit 2a3ed17; the branch is not landed (started)
 - [x] 2026-12-22 The contract range of the forms is `drawing@>=0.1.0, <0.2.0`: the module serves contract 0.1.0, so the earlier `<0.1.0` could never match a real service
 - [ ] Sample works: the module ships four drawings as data (`crates/fs-drawing-module/data/samples.toml`, source id `drawing.sample`, CC0, house, traffic light, flowchart, logo); the canvas stays blank here until the host's shelf serves a module's own sample set (C5, host 0.3.0); then drop the `[sample]` seed of the forms file
+
+## Cards from the old central list (audit 23.12.2026; triage by the owner)
+
+### Converting every program (blueprint and forms, no own code)
+- [ ] Convert the draw program to blueprint plus forms, with no own code, as part of the rule for every program.
+
+### Rules and decisions of 27.11. (8a)
+- [ ] Work through draw packages D0–D11 from the draw cut note, once the open design decisions are made.
+- [ ] Rename the local clone that still says fs-whiteboard, fast-forward main 13 commits behind origin, and classify the old r4 branches and worktree.
+
+### Scaffold and blueprint (2)
+- [ ] Update SCHNITT-namenswelle.md and the fs-release legacy data to the program name fs-writers; publish nothing as fs-document before the naming wave lands.
